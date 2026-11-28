@@ -1089,5 +1089,30 @@
     "note": "Double the matcha, espresso, and vanilla of the original Dirty Matcha, with milk held at 5 oz. Taste-tested: still balanced despite the stronger concentration. Estimated caffeine roughly 230–320 mg depending on capsules and matcha; a high-caffeine drink.",
     "approved": true,
     "field_note": "Jay taste-tested and confirmed that doubling the matcha, espresso, and vanilla while keeping milk at 5 oz still tastes balanced. Wharton Park Approved."
+  },
+  {
+    "category": "Hot Chocolate",
+    "name": "Wharton Signature Hot Chocolate",
+    "style": "Microwave · Hot · 3 Minutes",
+    "ingredients": [
+      "8 oz milk",
+      "1 oz heavy whipping cream",
+      "1½ tbsp unsweetened cocoa powder",
+      "1½ tbsp sugar",
+      "1 pump DaVinci vanilla syrup",
+      "1 pinch of salt",
+      "2 dashes of cinnamon",
+      "Marshmallows (measure with your heart)"
+    ],
+    "steps": [
+      "Combine cocoa powder, sugar, salt and cinnamon in a large microwave-safe mug.",
+      "Add 2 tbsp of the milk and microwave for 20 seconds; stir into a smooth paste.",
+      "Add remaining milk and heavy whipping cream; stir well.",
+      "Microwave for 90 seconds, stir, then heat in 30-second increments until desired temperature; do not boil.",
+      "Stir in vanilla syrup. Optionally use a handheld frother, then top with marshmallows."
+    ],
+    "note": "One mug, no saucepan. Rich and creamy; the microwave version is the tested house recipe.",
+    "approved": true,
+    "field_note": "Alissa approved — “Ah that’s a good one”."
   }
 ]
