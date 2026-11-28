@@ -1114,5 +1114,32 @@
     "note": "One mug, no saucepan. Rich and creamy; the microwave version is the tested house recipe.",
     "approved": true,
     "field_note": "Alissa approved — “Ah that’s a good one”."
+  },
+  {
+    "category": "Hot Chocolate",
+    "name": "Dirty Snowman",
+    "style": "Microwave · Nespresso · Hot",
+    "ingredients": [
+      "7 oz milk",
+      "1 oz heavy whipping cream",
+      "1 Nespresso espresso shot",
+      "1½ tbsp unsweetened cocoa powder",
+      "1½ tbsp sugar",
+      "1 pump DaVinci vanilla syrup",
+      "1 pinch of salt",
+      "2 dashes of cinnamon",
+      "Marshmallows (measure with your heart)"
+    ],
+    "steps": [
+      "Combine cocoa powder, sugar, salt and cinnamon in a large microwave-safe mug.",
+      "Add 2 tbsp of the milk and microwave for 20 seconds; stir into a smooth paste.",
+      "Add remaining milk and heavy whipping cream; stir well.",
+      "Microwave for 90 seconds, stir, then heat in 30-second increments until desired temperature; do not boil.",
+      "Brew one Nespresso espresso shot (preferably medium-to-dark roast) and stir into the hot chocolate with the vanilla syrup.",
+      "Optionally use a handheld frother, then top generously with marshmallows."
+    ],
+    "note": "An espresso-spiked twist on the Alissa-approved Wharton Signature Hot Chocolate. Reduce milk by 1 oz to make room for the espresso. Inspired by the Christmas decorating season.",
+    "approved": false,
+    "field_note": "Added to the menu by request before tasting. Taste test pending."
   }
 ]
