@@ -1141,5 +1141,170 @@
     "note": "An espresso-spiked twist on the Alissa-approved Wharton Signature Hot Chocolate. Reduce milk by 1 oz to make room for the espresso. Inspired by the Christmas decorating season.",
     "approved": false,
     "field_note": "Added to the menu by request before tasting. Taste test pending."
+  },
+  {
+    "category": "Espresso & Hot Coffee",
+    "name": "Black Forest Mocha",
+    "style": "Nespresso · Iced · Experimental",
+    "ingredients": [
+      "2 espresso shots",
+      "5 oz milk",
+      "1 oz half-and-half",
+      "2 tbsp chocolate Nesquik",
+      "1 pump cherry syrup",
+      "Ice"
+    ],
+    "steps": [
+      "Dissolve Nesquik in warm espresso.",
+      "Stir cherry syrup into the milk and half-and-half.",
+      "Combine over ice and taste."
+    ],
+    "note": "Start with one pump cherry to keep the chocolate and coffee dominant.",
+    "approved": false,
+    "field_note": "Experimental — proposed starting proportions; taste test pending."
+  },
+  {
+    "category": "Espresso & Hot Coffee",
+    "name": "Raspberry Truffle",
+    "style": "Nespresso · Iced · Experimental",
+    "ingredients": [
+      "2 espresso shots",
+      "5 oz milk",
+      "1 oz half-and-half",
+      "2 tbsp chocolate Nesquik",
+      "1 pump raspberry syrup",
+      "Ice"
+    ],
+    "steps": [
+      "Dissolve Nesquik in warm espresso.",
+      "Mix raspberry syrup with milk and half-and-half.",
+      "Combine over ice."
+    ],
+    "note": "Increase raspberry only if needed.",
+    "approved": false,
+    "field_note": "Experimental — proposed starting proportions; taste test pending."
+  },
+  {
+    "category": "Matcha",
+    "name": "Blackberry Matcha",
+    "style": "Iced · Experimental",
+    "ingredients": [
+      "3 g Matcha DNA powder (2 level DNA scoops)",
+      "2 oz warm water at 170–175°F",
+      "5 oz cold milk",
+      "1 pump blackberry syrup",
+      "1 pump vanilla syrup",
+      "Ice"
+    ],
+    "steps": [
+      "Sift and whisk matcha with warm water.",
+      "Mix syrups into cold milk and pour over ice.",
+      "Layer matcha on top and stir before drinking."
+    ],
+    "note": "Check whether the blackberry syrup curdles milk; if so, test a dairy-free version.",
+    "approved": false,
+    "field_note": "Experimental — proposed starting proportions; taste test pending."
+  },
+  {
+    "category": "Cold Brew",
+    "name": "Cherry Vanilla Cold Brew",
+    "style": "Iced · Experimental",
+    "ingredients": [
+      "8 oz ready-to-drink cold brew",
+      "1 pump cherry syrup",
+      "1 pump vanilla syrup",
+      "2 oz cold foam",
+      "Ice"
+    ],
+    "steps": [
+      "Stir syrups into cold brew.",
+      "Pour over ice and top with cold foam."
+    ],
+    "note": "Keep cold brew dominant; alternatively test cherry in the foam.",
+    "approved": false,
+    "field_note": "Experimental — proposed starting proportions; taste test pending."
+  },
+  {
+    "category": "Refreshers & Teas",
+    "name": "Dark Berry Refresher",
+    "style": "Iced · Experimental",
+    "ingredients": [
+      "8 oz lemonade",
+      "1 pump blackberry syrup",
+      "1 pump raspberry syrup",
+      "Ice"
+    ],
+    "steps": [
+      "Mix syrups into lemonade.",
+      "Pour over ice and adjust sweetness to taste."
+    ],
+    "note": "Start with one pump of each berry.",
+    "approved": false,
+    "field_note": "Experimental — proposed starting proportions; taste test pending."
+  },
+  {
+    "category": "Hot Chocolate",
+    "name": "Chocolate-Covered Cherry",
+    "style": "Microwave · Hot · Experimental",
+    "ingredients": [
+      "8 oz milk",
+      "1 oz heavy whipping cream",
+      "1½ tbsp unsweetened cocoa powder",
+      "1 tbsp sugar",
+      "1 pump cherry syrup",
+      "Pinch of salt",
+      "Whipped cream"
+    ],
+    "steps": [
+      "Mix cocoa, sugar, salt and 2 tbsp milk in a microwave-safe mug; heat 20 seconds and stir into a paste.",
+      "Add remaining milk and cream; microwave 90 seconds, stir, and heat in 30-second increments without boiling.",
+      "Stir in cherry syrup and top with whipped cream."
+    ],
+    "note": "Reduce sugar from the signature recipe to account for cherry syrup.",
+    "approved": false,
+    "field_note": "Experimental — proposed starting proportions; taste test pending."
+  },
+  {
+    "category": "Hot Chocolate",
+    "name": "Berry Dirty Snowman",
+    "style": "Microwave · Nespresso · Hot · Experimental",
+    "ingredients": [
+      "7 oz milk",
+      "1 oz heavy whipping cream",
+      "1 espresso shot",
+      "1½ tbsp unsweetened cocoa powder",
+      "1 tbsp sugar",
+      "1 pump vanilla syrup",
+      "1 pump raspberry syrup",
+      "Pinch of salt",
+      "2 dashes cinnamon",
+      "Marshmallows"
+    ],
+    "steps": [
+      "Mix cocoa, sugar, salt, cinnamon and 2 tbsp milk; microwave 20 seconds and stir into a paste.",
+      "Add remaining milk and cream; microwave 90 seconds, stir, and heat in 30-second increments without boiling.",
+      "Stir in espresso and syrups; top generously with marshmallows."
+    ],
+    "note": "A raspberry variation of the Dirty Snowman; watch for dairy separation.",
+    "approved": false,
+    "field_note": "Experimental — proposed starting proportions; taste test pending."
+  },
+  {
+    "category": "Sodas & Mocktails",
+    "name": "Cherry Limeade",
+    "style": "Sparkling · Iced · Experimental",
+    "ingredients": [
+      "8 oz sparkling water",
+      "2 pumps cherry syrup",
+      "½ oz fresh lime juice",
+      "Ice"
+    ],
+    "steps": [
+      "Add cherry syrup and lime juice to a glass with ice.",
+      "Top with sparkling water and stir gently."
+    ],
+    "note": "Adjust cherry and lime to taste.",
+    "approved": false,
+    "field_note": "Experimental — proposed starting proportions; taste test pending."
   }
 ]
