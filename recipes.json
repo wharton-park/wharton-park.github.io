@@ -19,6 +19,27 @@
   },
   {
     "category": "Espresso & Hot Coffee",
+    "name": "Iced Brown Sugar Oatmilk Shaken Espresso",
+    "style": "Nespresso · Iced",
+    "ingredients": [
+      "2 espresso shots",
+      "3 pumps DaVinci brown sugar syrup",
+      "2 dashes ground cinnamon",
+      "3 oz oat milk",
+      "1 cup ice"
+    ],
+    "steps": [
+      "Brew espresso and stir in brown sugar syrup and cinnamon.",
+      "Add to a shaker with ice and shake vigorously for 10–15 seconds.",
+      "Pour espresso and ice into a tall glass; slowly top with oat milk.",
+      "Finish with a light dusting of cinnamon."
+    ],
+    "note": "Regular espresso works in place of blonde espresso. For a stronger morning version, use 3 shots.",
+    "approved": true,
+    "field_note": "Added to the regular menu at user's request, December 4, 2026."
+  },
+  {
+    "category": "Espresso & Hot Coffee",
     "name": "Caramel Vanilla Iced Latte",
     "style": "Nespresso · Iced",
     "ingredients": [
