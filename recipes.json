@@ -197,6 +197,29 @@
   },
   {
     "category": "Espresso & Hot Coffee",
+    "name": "Dirty Vanilla Chai Latte",
+    "style": "Nespresso · Hot",
+    "ingredients": [
+      "2 espresso shots",
+      "4 oz milk",
+      "1 oz half-and-half",
+      "3 pumps DaVinci Chai Tea syrup",
+      "1 pump vanilla syrup",
+      "1 dash ground cinnamon"
+    ],
+    "steps": [
+      "Add both syrups to a mug.",
+      "Brew both espresso shots directly over the syrups and stir.",
+      "Combine milk and half-and-half in the Aeroccino, staying below the maximum frothing fill line, and use the hot froth setting.",
+      "Pour frothed dairy over the espresso.",
+      "Finish with a dusting of cinnamon."
+    ],
+    "note": "Use 4 oz milk instead of 5 oz to reduce the dairy volume and avoid frother overflow. Follow the Aeroccino’s maximum frothing fill line.",
+    "approved": true,
+    "field_note": "Jay taste-tested the hot version on December 29, 2026 — good. Only requested change: reduce milk by 1 oz because the original dairy volume overflowed the frother."
+  },
+  {
+    "category": "Espresso & Hot Coffee",
     "name": "Caramel Cream Espresso",
     "style": "Nespresso · Iced",
     "ingredients": [
